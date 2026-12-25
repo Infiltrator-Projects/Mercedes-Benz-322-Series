@@ -4,6 +4,14 @@
 
 ![Mercedes-Benz 322 series](previewimage.png)
 
+## History
+
+When Mercedes-Benz unveiled the **Kurzhauber** range in Stuttgart on 5 March 1959, German regulations were changing the proportions of a lorry. Limits on overall length made every centimetre ahead of the load platform valuable. Moving part of the engine back under the cab shortened the bonnet while leaving the front of the engine accessible from outside.
+
+The Mannheim-built L 322 was the medium-duty member of the new family. Its rounded bonnet, broad grille and headlamps set into the wings became a familiar sight on building sites and delivery rounds. A tipper could use a short chassis, while a longer wheelbase made room for a substantial box body.
+
+In 1963 Mercedes-Benz changed its numbering system and the 322 became the **1113**, a badge indicating the approximate gross weight and engine output. The adoption of the direct-injection OM 352 diesel marked another important step in the model’s long working life.
+
 ## Installation
 
 1. [Download 900000322.zip](https://github.com/Infiltrator-Projects/Mercedes-Benz-322-Series/raw/refs/heads/main/production/900000322.zip).
