@@ -1,0 +1,63 @@
+{
+  "kind": "truck",
+  "map": {
+    "bm322_l322_box_truck_1959": "x322",
+    "bm322_l322_flatbed_1959": "x322",
+    "bm322_lk322_tipper_1959": "x322",
+    "bm322_l322_box_truck_1961": "x322",
+    "bm322_l322_flatbed_1961": "x322",
+    "bm322_lk322_tipper_1961": "x322",
+    "bm322_l1113_box_truck_1963": "x322",
+    "bm322_l1113_flatbed_1963": "x322",
+    "bm322_lk1113_tipper_1963": "x322",
+    "bm322_l1113_box_truck_5p15t": "x322",
+    "bm322_l1113_box_truck_5p65t": "x322",
+    "bm322_l1113_flatbed_6p05t": "x322",
+    "bm322_l1113_flatbed_6p45t": "x322",
+    "bm322_l1113_fuel_tanker_4p95t": "x322",
+    "bm322_l1113_fuel_tanker_5p35t": "x322",
+    "bm322_l1113_mixer": "x322",
+    "bm322_l1113_mobile_crane": "x322",
+    "bm322_l1113_reefer_4p45t": "x322",
+    "bm322_l1113_reefer_4p95t": "x322",
+    "bm322_l1113_refuse_collector": "x322",
+    "bm322_l1113_sewage_tanker": "x322",
+    "bm322_l1113_skip_loader": "x322",
+    "bm322_l1113_stake": "x322",
+    "bm322_l1113_water_tanker": "x322",
+    "bm322_lk1113_tipper_1964": "x322",
+    "bm322_l1113_fire_engine": "x322",
+    "bm322_l1113_box_truck_1966": "x322",
+    "bm322_l1113_flatbed_1966": "x322",
+    "bm322_lk1113_tipper_1966": "x322"
+  },
+  "profiles": {
+    "x322": {
+      "side": [
+        87,
+        70,
+        45,
+        67,
+        48,
+        46,
+        69,
+        42,
+        75,
+        27,
+        82,
+        24,
+        100,
+        26,
+        104,
+        40,
+        197,
+        40,
+        201,
+        62
+      ],
+      "references": [
+        "https://www.fahrzeugbilder.de/bild/LKW%2BOldtimer~Mercedes-Benz~Alle/119076/mercedes-1113-rundhauber-des-thw-regen.html"
+      ]
+    }
+  }
+}

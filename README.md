@@ -14,8 +14,8 @@ In 1963 Mercedes-Benz changed its numbering system and the 322 became the **1113
 
 ## Installation
 
-1. [Download 900000322.zip](https://github.com/Infiltrator-Projects/Mercedes-Benz-322-Series/raw/refs/heads/main/production/900000322.zip).
-2. Extract the ZIP into `SovietRepublic/media_soviet/workshop_wip/`.
+1. [Download 900000322.tar.xz](https://github.com/Infiltrator-Projects/Mercedes-Benz-322-Series/raw/refs/heads/main/production/900000322.tar.xz).
+2. Extract the archive into `SovietRepublic/media_soviet/workshop_wip/`.
 3. Check that the file is at `workshop_wip/900000322/workshopconfig.ini`.
 
 ## Vehicles
